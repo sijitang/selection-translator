@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; --accent: #2b6cb0; --muted: #667080; }
+@media (prefers-color-scheme: dark) { :root { --accent: #7fb2e5; --muted: #9aa3b2; } }
+body { font: 17px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: .5rem 0; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .25rem; }
+p { margin: .5rem 0; overflow-wrap: anywhere; }
+a { color: var(--accent); }
+.lead { font-size: 1.2rem; }
+.button { display: inline-block; margin-top: .75rem; padding: .6rem 1.2rem; border-radius: .4rem; background: #2b6cb0; color: #fff; text-decoration: none; }
+footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
