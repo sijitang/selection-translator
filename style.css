@@ -7,4 +7,5 @@ p { margin: .5rem 0; overflow-wrap: anywhere; }
 a { color: var(--accent); }
 .lead { font-size: 1.2rem; }
 .button { display: inline-block; margin-top: .75rem; padding: .6rem 1.2rem; border-radius: .4rem; background: #2b6cb0; color: #fff; text-decoration: none; }
+.button.buy { background: #c2410c; font-weight: 700; }
 footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
